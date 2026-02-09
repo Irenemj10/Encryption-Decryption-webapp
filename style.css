@@ -1,0 +1,126 @@
+/* General body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1b1b1b, #2a2a2a);
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container with glassy/futuristic effect */
+.container {
+    width: 50%;
+    margin: 50px auto;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    box-shadow: 0 0 20px #C8A2C8, 0 0 40px #C8A2C8 inset;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+    border: 1px solid #C8A2C8;
+}
+
+/* Headers */
+h2 {
+    text-align: center;
+    color: #C8A2C8;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 0 0 5px #C8A2C8;
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(135deg, #C8A2C8, #8B008B);
+    color: white;
+    padding: 12px 25px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 0 10px #C8A2C8;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #8B008B, #C8A2C8);
+    box-shadow: 0 0 20px #C8A2C8, 0 0 30px #C8A2C8 inset;
+    transform: translateY(-2px);
+}
+
+/* Inputs */
+input[type=text], input[type=file], input[type=password] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #C8A2C8;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type=text]:focus,
+input[type=password]:focus,
+input[type=file]:focus {
+    border-color: #8B008B;
+    box-shadow: 0 0 10px #C8A2C8;
+}
+
+/* Flash Messages */
+.alert {
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    background-color: #ff4d4d; /* red for errors */
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+.success {
+    background-color: #8B008B; /* lilac for success */
+    box-shadow: 0 0 10px #C8A2C8;
+}
+
+/* Tables for logs */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #C8A2C8;
+}
+
+th {
+    background: rgba(200, 162, 200, 0.3);
+    color: white;
+    text-shadow: 0 0 3px #C8A2C8;
+}
+
+/* Recommended Key Paragraph */
+.recommendation {
+    color: #C8A2C8;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 0 0 5px #8B008B;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #C8A2C8;
+}
+
+a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 5px #C8A2C8;
+}

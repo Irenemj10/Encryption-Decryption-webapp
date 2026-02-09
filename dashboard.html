@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SecureVault Dashboard</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+<h2>Welcome, {{ session['user'] }}</h2>
+
+{% with messages = get_flashed_messages() %}
+  {% for message in messages %}
+    <div class="alert">{{ message }}</div>
+  {% endfor %}
+{% endwith %}
+
+<a href="/encrypt"><button>Encrypt File</button></a>
+<a href="/decrypt"><button>Decrypt File</button></a>
+<a href="/activity"><button>Activity Logs</button></a>
+<a href="/logout"><button>Logout</button></a>
+
+</div>
+</body>
+</html>

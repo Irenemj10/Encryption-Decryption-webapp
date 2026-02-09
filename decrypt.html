@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Decrypt File - SecureVault</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Decrypt File</h2>
+
+    <!-- Flash messages -->
+    {% with messages = get_flashed_messages() %}
+      {% for message in messages %}
+        <div class="alert">{{ message }}</div>
+      {% endfor %}
+    {% endwith %}
+
+    <!-- Decrypt Form -->
+    <form method="post" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <input type="text" name="key" placeholder="Enter secret key used for encryption" required>
+        
+        {% if recommended_key %}
+        <p class="recommendation">Recommended Key Size: {{ recommended_key }} bytes</p>
+        {% endif %}
+
+        <button type="submit">Decrypt & Download</button>
+    </form>
+
+    <!-- Back button -->
+    <a href="/dashboard"><button>Back to Dashboard</button></a>
+</div>
+</body>
+</html>
